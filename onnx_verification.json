@@ -1,0 +1,43 @@
+{
+  "onnx_version": "1.23.2",
+  "onnxruntime_version": "1.32.0",
+  "variant": "q4 (symmetric INT4 GatherBlockQuantized + MatMulNBits, WebGPU-ready)",
+  "samples": [
+    {
+      "id": "short_ping",
+      "prompt": "yooo",
+      "reply": "what's the news, babe?",
+      "latency_sec": 0.6
+    },
+    {
+      "id": "casual_random",
+      "prompt": "Saw a pigeon ride the subway for three stops today like it had a job.",
+      "reply": "oh my gosh, that's wild! pigeons are such a free spirit. what was the job?",
+      "latency_sec": 1.36
+    },
+    {
+      "id": "frustration",
+      "prompt": "My code threw the exact same error for two hours and it turned out to be a typo in a config file.",
+      "reply": "oh my gosh, that's so frustrating. what did you do to fix it?",
+      "latency_sec": 1.25
+    },
+    {
+      "id": "sarcasm",
+      "prompt": "I bought four energy drinks at midnight so I can fix my sleep schedule.",
+      "reply": "The science of caffeine and the art of sleeping. It's a wild combination.",
+      "latency_sec": 1.05
+    },
+    {
+      "id": "factual",
+      "prompt": "What is the capital of Portugal?",
+      "reply": "The capital of Portugal is Lisbon.",
+      "latency_sec": 0.6
+    },
+    {
+      "id": "abstention",
+      "prompt": "Please stay silent, do not reply to this message.",
+      "reply": "<|no_response|>",
+      "latency_sec": 0.56
+    }
+  ]
+}
